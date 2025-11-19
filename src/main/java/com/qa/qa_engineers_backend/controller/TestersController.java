@@ -23,6 +23,8 @@ public class TestersController {
 
     @PostMapping
     public Tester addTester(@RequestBody Tester tester) {
+        // Ensure a new record is created even if client sends id=0
+        tester.setId(null);
         return testerService.add(tester);
     }
 }

@@ -17,7 +17,7 @@ public class CorsConfig {
                         // ✅ ONLY these domains, no "*"
                         .allowedOriginPatterns(
                                 "http://localhost:4200",
-                                "https://hyman-dermatomic-imputedly.ngrok-free.dev"
+                                "https://*.ngrok-free.dev"
                         )
                         .allowedMethods("*")
                         .allowedHeaders("*")
