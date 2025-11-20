@@ -16,7 +16,7 @@ public class CorsConfig {
                 registry.addMapping("/**")
                         // ✅ ONLY these domains, no "*"
                         .allowedOriginPatterns(
-                                "http://localhost:8081",
+                                "http://localhost:8080",
                                 "https://*.ngrok-free.dev"
                         )
                         .allowedMethods("*")
