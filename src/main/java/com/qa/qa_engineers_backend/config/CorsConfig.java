@@ -14,10 +14,11 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
-                        // ✅ ONLY these domains, no "*"
                         .allowedOriginPatterns(
+                                "http://localhost:4200",
                                 "http://localhost:8080",
-                                "https://*.ngrok-free.dev"
+                                "https://*.trycloudflare.com",   // Cloudflare domain
+                                "https://*.ngrok-free.dev"       // only if you use ngrok
                         )
                         .allowedMethods("*")
                         .allowedHeaders("*")
