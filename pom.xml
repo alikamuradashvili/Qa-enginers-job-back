@@ -24,7 +24,14 @@
         <java.version>17</java.version>
     </properties>
 
-    <dependencies>
+        <dependencies>
+        
+        <!-- HTML parser for scraping -->
+        <dependency>
+            <groupId>org.jsoup</groupId>
+            <artifactId>jsoup</artifactId>
+            <version>1.18.1</version>
+        </dependency>
 
         <!-- Web API -->
         <dependency>

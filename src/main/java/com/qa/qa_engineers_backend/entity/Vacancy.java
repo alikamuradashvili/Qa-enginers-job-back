@@ -24,8 +24,20 @@ public class Vacancy {
     @Column(columnDefinition = "text")
     private String description;
 
+    @Column(name = "source_url", length = 500, unique = true)
+    private String sourceUrl;
+
+    // Optional metadata parsed from listing page
+    private String location;
+
+    @Column(name = "deadline")
+    private String deadline;
+
+    @Column(name = "has_salary")
+    private Boolean hasSalary;
+
     @CreationTimestamp
     @Column(name = "created_at")
+    @Schema(accessMode = Schema.AccessMode.READ_ONLY)
     private LocalDateTime createdAt;
 }
-
